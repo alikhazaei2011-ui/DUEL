@@ -76,7 +76,8 @@ themeToggle.onclick=()=>setTheme(document.body.classList.contains('forest')?'nig
 roomShortcut.onclick=async()=>{if(!room)return;try{await navigator.clipboard.writeText(room.invite_code);roomShortcut.title='کد دعوت کپی شد';roomShortcut.style.color='var(--primary)';setTimeout(()=>roomShortcut.title='کپی کد دعوت',1600)}catch{alert('کد دعوت: '+room.invite_code)}};
 let user=null,room=null,challenge=null,tab='home',logs=[],challenges=[],roomMembers=[],memberNames={},showCreate=false,selectedChallengeId=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function localIsoDate(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}\nfunction jalaliDate(value){if(!value)return '—';const raw=String(value);const d=new Date(raw.length===10?raw+'T12:00:00':raw);if(Number.isNaN(d.getTime()))return esc(raw);return new Intl.DateTimeFormat('fa-IR-u-ca-persian',{year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
+function localIsoDate(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function jalaliDate(value){if(!value)return '—';const raw=String(value);const d=new Date(raw.length===10?raw+'T12:00:00':raw);if(Number.isNaN(d.getTime()))return esc(raw);return new Intl.DateTimeFormat('fa-IR-u-ca-persian',{year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
 
 function note(t){const e=document.querySelector('#note');if(e)e.textContent=t}
 async function run(fn,reload=true){try{await fn();if(reload)await load()}catch(e){alert(e.message||'خطا')}}
