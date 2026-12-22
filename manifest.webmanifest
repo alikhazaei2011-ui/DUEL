@@ -1,1 +1,25 @@
-{"name":"DUEL","short_name":"DUEL","start_url":"/","display":"standalone","background_color":"#f4f6f2","theme_color":"#438b55","lang":"fa","dir":"rtl"}
+{
+  "name": "DUEL | دوئل",
+  "short_name": "DUEL",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10191d",
+  "theme_color": "#087e83",
+  "lang": "fa",
+  "dir": "rtl",
+  "description": "رقابت دونفره، چالش‌ها و پیشرفت روزانه",
+  "scope": "/",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
