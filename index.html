@@ -1,21 +1,21 @@
 <!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#087e83"><link rel="manifest" href="/manifest.webmanifest"><title>DUEL — بدون بهانه، فقط پیشرفت</title><style>@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
-:root{font-family:'Vazirmatn',sans-serif;color:#17252b;background:#f4f7f7;font-synthesis:none}
-*{box-sizing:border-box}body{margin:0;background:#f4f7f7;min-height:100vh;font-family:'Vazirmatn',sans-serif}
-button,input{font-family:inherit}.wrap{max-width:720px;margin:auto;min-height:100vh;padding:0 0 100px;background:#f4f7f7}
-header{height:68px;padding:0 20px;display:flex;justify-content:space-between;align-items:center;background:#fff;border-bottom:1px solid #e8eeee;position:sticky;top:0;z-index:10}
-.logo{font-size:24px;font-weight:900;letter-spacing:1.5px;color:#087e83}main{padding:18px 16px 30px}
-.tabs{position:fixed;bottom:0;left:0;right:0;max-width:720px;margin:auto;z-index:20;display:flex;gap:5px;padding:9px 10px calc(9px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e5eded;box-shadow:0 -5px 22px #19343a0d}
-.tabs button{flex:1;background:transparent;color:#718087;font-size:12px;font-weight:600;margin:0;padding:11px 3px;border:0;border-radius:13px}.tabs button.on{background:#e5f5f3;color:#087e83;font-weight:800}
-.hide{display:none}.card{background:#fff;border:1px solid #e7eeee;border-radius:20px;padding:19px;margin:13px 0;box-shadow:0 5px 18px #18373b08}
-h1{font-size:25px;line-height:1.65;margin:10px 0 5px;font-weight:900;color:#18343a}h2{font-size:18px;margin:4px 0 12px;font-weight:800;color:#18343a}
-.muted{color:#718087;font-size:13px;line-height:2}input,button{width:100%;padding:13px 14px;border-radius:13px;margin:7px 0;border:1px solid #dce7e7;outline:none;font-size:14px}
-input{background:#f8fbfb;color:#18343a}input::placeholder{color:#9aa8aa}input:focus{border-color:#15969a;box-shadow:0 0 0 3px #15969a18}
-button{background:#087e83;color:#fff;border:0;font-weight:800;cursor:pointer}button:active{transform:scale(.985)}.secondary{background:#eaf4f3;color:#087e83;border:1px solid #d6eae8}
+:root{font-family:'Vazirmatn',sans-serif;color:#25243a;background:#f5f3fa;font-synthesis:none;--bg:#f5f3fa;--surface:#fff;--surface2:#f8f6fc;--text:#25243a;--muted:#858398;--line:#eae6f2;--primary:#6655c7;--primary2:#8878e4;--soft:#efedfb;--accent:#e9a86b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);min-height:100vh;font-family:'Vazirmatn',sans-serif;color:var(--text);transition:background .2s,color .2s}
+button,input{background:var(--surface2);color:var(--text);border:1px solid var(--line);width:100%;min-width:0;padding:13px 14px;border-radius:14px;margin:6px 0;font-size:14px}.wrap{max-width:720px;margin:auto;min-height:100vh;padding:0 0 100px;background:var(--bg)}
+header{height:66px;padding:0 19px;display:flex;justify-content:space-between;align-items:center;background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #30245a08}
+.logo{font-size:23px;font-weight:900;letter-spacing:1.5px;color:var(--primary)}main{padding:18px 16px 30px}main{padding:18px 16px 30px}
+.tabs{position:fixed;bottom:0;left:0;right:0;max-width:720px;margin:auto;z-index:20;display:flex;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -8px 25px #30245a0c}
+.tabs button{background:var(--primary);color:#fff;border:0;font-weight:800;cursor:pointer;width:100%;padding:13px 14px;border-radius:14px;margin:7px 0;font-size:14px;box-shadow:0 5px 13px #6655c729}.tabs button.on{background:var(--soft);color:var(--primary);font-weight:800}.tab-icon{width:20px;height:20px;display:block}.tab-icon svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hide{display:none}.card{background:var(--surface);border:1px solid var(--line);border-radius:23px;padding:20px;margin:14px 0;box-shadow:0 9px 28px #30245a0a}
+h1{font-size:25px;line-height:1.65;margin:10px 0 5px;font-weight:900;color:var(--text)}h2{font-size:18px;margin:4px 0 12px;font-weight:800;color:var(--text)}
+.muted{color:var(--muted);font-size:12px;line-height:2}input,button{width:100%;padding:13px 14px;border-radius:13px;margin:7px 0;border:1px solid #dce7e7;outline:none;font-size:14px}
+input{background:#f8fbfb;color:#18343a}input::placeholder{color:#aaa7b8;font-size:12px;opacity:1}input:focus{border-color:#15969a;box-shadow:0 0 0 3px #15969a18}
+button{background:#087e83;color:#fff;border:0;font-weight:800;cursor:pointer}button:active{transform:scale(.985)}.secondary{background:var(--soft);color:var(--primary);border:1px solid #e1dcf8;box-shadow:none}
 .row{display:flex;gap:9px;align-items:center}.row>*{flex:1;min-width:0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
-.stat{background:#f4f9f8;border:1px solid #e3efed;border-radius:15px;padding:13px 6px;text-align:center}.stat b{display:block;font-size:21px;color:#087e83;margin-bottom:4px}.stat small{font-size:11px;color:#718087}
+.stat{background:var(--surface2);border:1px solid var(--line);border-radius:17px;padding:13px 6px;text-align:center}.stat b{display:block;font-size:21px;color:var(--primary);margin-bottom:4px}.stat small{font-size:11px;color:#718087}
 .bar{height:9px;background:#e8eeee;border-radius:20px;overflow:hidden;margin-top:16px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#087e83,#42b7a9);border-radius:20px}
-.pill{display:inline-flex;font-size:11px;font-weight:800;color:#087e83;background:#e7f5f3;border:1px solid #d5ece8;border-radius:30px;padding:6px 11px}
+.pill{display:inline-flex;font-size:11px;font-weight:800;color:var(--primary);background:var(--soft);border:1px solid #e4dff8;border-radius:30px;padding:6px 11px}
 .private{color:#087e83;font-size:12px;line-height:1.9;background:#eef8f6;padding:10px 12px;border-radius:12px}
 .tablewrap{overflow:auto;border:1px solid #e2ebeb;border-radius:14px;margin:12px 0}table{width:100%;border-collapse:collapse;min-width:300px;text-align:right;font-size:12px}
 th,td{padding:12px 10px;border-bottom:1px solid #edf1f1}th{color:#607277;background:#f5f9f9;font-weight:700}td{color:#294047}tr:last-child td{border:0}.you{color:#087e83;font-weight:800}
@@ -24,40 +24,48 @@ th,td{padding:12px 10px;border-bottom:1px solid #edf1f1}th{color:#607277;backgro
 @media(max-width:390px){main{padding:13px 12px 25px}.card{padding:16px;border-radius:17px}.stats{gap:6px}.stat{padding:11px 3px}.stat b{font-size:18px}h1{font-size:22px}.tabs{padding-left:6px;padding-right:6px}.tabs button{font-size:10px;padding:10px 2px}}
 .field{display:block;margin:15px 0 5px;color:#294047;font-size:13px;font-weight:800}.info-panel{background:#edf7f6;border:1px solid #d8ece9;border-radius:16px;padding:14px;margin:14px 0}.info-panel b{display:block;color:#087e83;font-size:13px;margin-bottom:5px}.info-panel p{margin:0;color:#62767a;font-size:12px;line-height:2}
 .head-actions{display:flex;align-items:center;gap:8px;direction:ltr}
-.head-chip,.theme-toggle{width:auto;margin:0;padding:7px 11px;border-radius:20px;font-size:11px;font-weight:700}
-.head-chip{background:#e8f5f3;color:#087e83;border:1px solid #d5eae7}
+.head-chip,.theme-toggle{width:38px;height:38px;padding:0;border-radius:50%;background:var(--surface2);color:var(--primary);border:1px solid var(--line);font-size:18px;box-shadow:none}
+.head-chip{background:var(--soft);color:var(--primary);border:1px solid #e1dcf8;box-shadow:none}
 .theme-toggle{width:38px;height:38px;padding:0;border-radius:50%;background:#f1f5f5;color:#294047;border:1px solid #e1e9e9;font-size:18px}
 .field-hint{font-size:11px;color:#98a5a8;line-height:1.8;margin:2px 3px 8px}
 input::placeholder{color:#a5afb2;font-size:12px;opacity:1}
 .progress-person{margin:14px 0}
 .progress-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#53686d;margin-bottom:6px}
 .progress-head b{color:#087e83}
-.progress-track{height:9px;background:#e8eeee;border-radius:20px;overflow:hidden}
-.progress-track i{display:block;height:100%;background:linear-gradient(90deg,#087e83,#52b9ad);border-radius:20px;transition:width .25s}
-body.dark{background:#101a1d;color:#e5eeee}
-body.dark .wrap{background:#101a1d}
-body.dark header,body.dark .tabs{background:#172326;border-color:#26383b}
-body.dark .card{background:#1a292c;border-color:#2a3d40;box-shadow:0 5px 18px #0003}
-body.dark h1,body.dark h2,body.dark td,body.dark .field{color:#e4eeee}
-body.dark .muted,body.dark .field-hint{color:#a4b5b7}
-body.dark input{background:#132124;color:#edf6f5;border-color:#34494c}
-body.dark input::placeholder{color:#879a9d}
-body.dark .stat,body.dark .stepbox,body.dark th{background:#203235;border-color:#304649;color:#d8e6e5}
-body.dark .stat small,body.dark .stepbox span,body.dark th{color:#b3c4c5}
-body.dark .info-panel,body.dark .private{background:#1c3838;border-color:#2b5050}
-body.dark .info-panel p{color:#b5c9c8}
-body.dark .tablewrap{border-color:#34494c}
-body.dark th,body.dark td{border-color:#304346}
-body.dark .tabs button{color:#a8b8ba}
-body.dark .tabs button.on{background:#244847;color:#80d7cb}
-body.dark .head-chip{background:#244847;color:#9be2d8;border-color:#315c59}
-body.dark .theme-toggle{background:#26383b;color:#ffe4a3;border-color:#405457}
-body.dark .secondary{background:#244847;color:#9be2d8;border-color:#315c59}
-body.dark .bar,body.dark .progress-track{background:#34474a}
-body.dark .you,body.dark .progress-head b{color:#8ed9ce}
-body.dark .pill{background:#244847;color:#9be2d8;border-color:#315c59}
-body.dark .danger{background:#482a27;color:#ffddd7;border-color:#75413b}
-</style></head><body><div class="wrap"><header><div class="logo">DUEL</div><div class="head-actions"><button id="roomShortcut" class="head-chip" style="display:none">کد دعوت</button><button id="themeToggle" class="theme-toggle" aria-label="تغییر تم">☾</button></div></header><nav class="tabs hide" id="tabs"><button data-tab="home" class="on">خانه</button><button data-tab="challenge">چالش</button><button data-tab="body">دفتر بدن</button><button data-tab="account">حساب</button></nav><main id="app"><div class="card"><h2>در حال آماده‌سازی دوئل...</h2></div></main></div>
+.progress-track{height:9px;background:#ece9f3;border-radius:20px;overflow:hidden}
+.progress-track i{display:block;height:100%;background:linear-gradient(90deg,var(--primary),var(--primary2));border-radius:20px;transition:width .25s}
+body.dark{--bg:#151421;--surface:#201e30;--surface2:#29273a;--text:#f0eef9;--muted:#aaa6bd;--line:#353248;--primary:#a99af7;--primary2:#c0b5ff;--soft:#302c49;--accent:#e9a86b;background:var(--bg);color:var(--text)}
+body.dark .wrap{background:var(--bg)}
+body.dark header,body.dark .tabs{background:var(--surface);border-color:var(--line)}
+body.dark .card{background:var(--surface);border-color:var(--line);box-shadow:0 9px 28px #0002}
+body.dark h1,body.dark h2,body.dark td,body.dark .field{color:var(--text)}
+body.dark .muted,body.dark .field-hint{color:var(--muted)}
+body.dark input{background:var(--surface2);color:var(--text);border-color:var(--line)}
+body.dark input::placeholder{color:#8f8aa4}
+body.dark .stat,body.dark .stepbox,body.dark th{background:var(--surface2);border-color:var(--line);color:var(--text)}
+body.dark .stat small,body.dark .stepbox span,body.dark th{color:var(--muted)}
+body.dark .info-panel,body.dark .private{background:var(--soft);border-color:var(--line)}
+body.dark .info-panel p{color:var(--muted)}
+body.dark .tablewrap{border-color:var(--line)}
+body.dark th,body.dark td{border-color:var(--line)}
+body.dark .tabs button{color:var(--muted)}
+body.dark .tabs button.on{background:var(--soft);color:var(--primary)}
+body.dark .head-chip{background:var(--soft);color:var(--primary);border-color:var(--line)}
+body.dark .theme-toggle{background:var(--surface2);color:#f3d18c;border-color:var(--line)}
+body.dark .secondary{background:var(--soft);color:var(--primary);border-color:var(--line)}
+body.dark .bar,body.dark .progress-track{background:#3a374d}
+body.dark .you,body.dark .progress-head b{color:var(--primary)}
+body.dark .pill{background:var(--soft);color:var(--primary);border-color:var(--line)}
+body.dark .danger{background:#482a35;color:#ffddd7;border-color:#75414b}
+
+.activity-entry{display:grid;grid-template-columns:1fr;gap:8px;margin:16px 0 20px;padding:14px;background:var(--surface2);border:1px solid var(--line);border-radius:18px}
+.activity-label{display:flex;align-items:center;gap:8px;color:var(--text);font-size:13px;font-weight:800}
+.activity-label .entry-icon{width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:var(--soft);color:var(--primary);font-size:17px}
+.activity-entry input{margin:0;height:47px;background:var(--surface)}
+.activity-entry button{margin:0;height:45px}
+.challenge-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@media(max-width:390px){.activity-entry{padding:11px}.tabs button{font-size:10px}.tab-icon{width:19px;height:19px}}
+</style></head><body><div class="wrap"><header><div class="logo">DUEL</div><div class="head-actions"><button id="roomShortcut" class="head-chip" style="display:none">کد دعوت</button><button id="themeToggle" class="theme-toggle" aria-label="تغییر تم">☾</button></div></header><nav class="tabs hide" id="tabs"><button data-tab="home" class="on"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span><span>خانه</span></button><button data-tab="challenge"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M8 5H5a2 2 0 0 0-2 2v3a4 4 0 0 0 4 4h1m8-9h3a2 2 0 0 1 2 2v3a4 4 0 0 1-4 4h-1M8 3h8v8a4 4 0 0 1-8 0zM12 15v6m-4 0h8"/></svg></span><span>چالش</span></button><button data-tab="body"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7zM9 7h6m-6 4h6m-6 4h4"/></svg></span><span>دفتر بدن</span></button><button data-tab="account"><span class="tab-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>حساب</span></button></nav><main id="app"><div class="card"><h2>در حال آماده‌سازی دوئل...</h2></div></main></div>
 <script type="module">
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 const db=createClient('https://ynljerbnsmevingijime.supabase.co','sb_publishable_MdXFzysLunBjP8_swz1FNQ_rPE77Pf_');
@@ -94,7 +102,7 @@ if(tab==='home'&&room){if(challenge)document.querySelector('#add')?.addEventList
 if(tab==='home'&&room&&!challenge)document.querySelector('#newchallenge').onclick=()=>run(async()=>{const title=document.querySelector('#title').value.trim(),target=Number(document.querySelector('#target').value),unit=document.querySelector('#unit').value.trim();if(!title||!target||target<1||!unit)throw new Error('نام فعالیت، هدف و واحد شمارش را وارد کن.');const start=new Date(),end=new Date(start.getFullYear(),start.getMonth()+1,0);const {data,error}=await db.from('challenges').insert({room_id:room.id,created_by:user.id,title,target_value:target,unit,starts_on:start.toISOString().slice(0,10),ends_on:end.toISOString().slice(0,10),status:'pending'}).select().single();if(error)throw error;const {error:e}=await db.from('challenge_participants').insert({challenge_id:data.id,user_id:user.id,response:'accepted'});if(e)throw e});
 if(tab==='body'){document.querySelector('#savebody').onclick=()=>run(async()=>{const w=document.querySelector('#weight').value;if(w){const {error}=await db.from('body_entries').upsert({user_id:user.id,weight_kg:+w});if(error)throw error}const f=document.querySelector('#photo').files[0];if(f){const path=user.id+'/'+Date.now()+'-'+f.name.replace(/[^a-zA-Z0-9._-]/g,'_');const {error}=await db.storage.from('body-journal').upload(path,f);if(error)throw error;const {error:e}=await db.from('body_photos').insert({user_id:user.id,storage_path:path});if(e)throw e}});db.from('body_entries').select('*').eq('user_id',user.id).order('entry_date',{ascending:false}).then(({data})=>{document.querySelector('#bodylist').innerHTML=(data||[]).map(x=>'<p>'+esc(x.entry_date)+' — '+esc(x.weight_kg||'')+' kg</p>').join('')})}
 document.querySelector('#saveProfile')?.addEventListener('click',()=>run(async()=>{const n=document.querySelector('#profileName').value.trim();if(!n)throw new Error('نام را وارد کن');const {error}=await db.auth.updateUser({data:{display_name:n}});if(error)throw error}));document.querySelector('#signout')?.addEventListener('click',()=>{if(confirm('از حساب خارج شوی؟'))db.auth.signOut()})}
-function challengeCard(mine,other){const p=Math.min(100,mine/Number(challenge.target_value)*100);return `<section class="card"><span class="pill">چالش مشترک این ماه</span><h2>${esc(challenge.title)}</h2><p class="muted">هدف هر دو نفر: ${Number(challenge.target_value).toLocaleString('fa-IR')} ${esc(challenge.unit)} تا پایان ماه</p><div class="stats"><div class="stat"><b>${mine.toLocaleString('fa-IR')}</b><small>فعالیت من</small></div><div class="stat"><b>${other.toLocaleString('fa-IR')}</b><small>فعالیت رفیق</small></div><div class="stat"><b>${Number(challenge.target_value).toLocaleString('fa-IR')}</b><small>هدف مشترک</small></div></div><div class="progress-person"><div class="progress-head"><span>پیشرفت من</span><b>${Math.round(p)}٪</b></div><div class="progress-track"><i style="width:${p}%"></i></div></div><div class="progress-person"><div class="progress-head"><span>پیشرفت رفیق</span><b>${Math.round(Math.min(100,other/Number(challenge.target_value)*100))}٪</b></div><div class="progress-track"><i style="width:${Math.min(100,other/Number(challenge.target_value)*100)}%"></i></div></div><div class="row"><label class="field" for="amount">ثبت فعالیت امروز</label><input id="amount" type="number" min="1" inputmode="numeric" placeholder="مثلاً تعداد شناهایی که امروز انجام دادی"><button id="add">ثبت فعالیت</button></div><h2>جدول رقابت</h2><div class="tablewrap"><table><thead><tr><th>شرکت‌کننده</th><th>مجموع ثبت‌شده</th><th>مانده تا هدف</th></tr></thead><tbody><tr><td class="you">من</td><td>${mine.toLocaleString('fa-IR')} ${esc(challenge.unit)}</td><td>${Math.max(0,Number(challenge.target_value)-mine).toLocaleString('fa-IR')}</td></tr><tr><td>حریف</td><td>${other.toLocaleString('fa-IR')} ${esc(challenge.unit)}</td><td>${Math.max(0,Number(challenge.target_value)-other).toLocaleString('fa-IR')}</td></tr></tbody></table></div><p class="muted">هر فعالیتی ثبت شود، مجموع هر دو نفر در جدول به‌روز می‌شود.</p></section>`}
+function challengeCard(mine,other){const p=Math.min(100,mine/Number(challenge.target_value)*100);return `<section class="card"><span class="pill">چالش مشترک این ماه</span><h2>${esc(challenge.title)}</h2><p class="muted">هدف هر دو نفر: ${Number(challenge.target_value).toLocaleString('fa-IR')} ${esc(challenge.unit)} تا پایان ماه</p><div class="stats"><div class="stat"><b>${mine.toLocaleString('fa-IR')}</b><small>فعالیت من</small></div><div class="stat"><b>${other.toLocaleString('fa-IR')}</b><small>فعالیت رفیق</small></div><div class="stat"><b>${Number(challenge.target_value).toLocaleString('fa-IR')}</b><small>هدف مشترک</small></div></div><div class="progress-person"><div class="progress-head"><span>پیشرفت من</span><b>${Math.round(p)}٪</b></div><div class="progress-track"><i style="width:${p}%"></i></div></div><div class="progress-person"><div class="progress-head"><span>پیشرفت رفیق</span><b>${Math.round(Math.min(100,other/Number(challenge.target_value)*100))}٪</b></div><div class="progress-track"><i style="width:${Math.min(100,other/Number(challenge.target_value)*100)}%"></i></div></div><div class="activity-entry"><label class="activity-label" for="amount"><span class="entry-icon">＋</span><span>ثبت تعداد امروز</span></label><input id="amount" type="number" min="1" inputmode="numeric" placeholder="مثلاً ۳۰"><button id="add">ثبت فعالیت امروز</button></div><h2>جدول رقابت</h2><div class="tablewrap"><table><thead><tr><th>شرکت‌کننده</th><th>مجموع ثبت‌شده</th><th>مانده تا هدف</th></tr></thead><tbody><tr><td class="you">من</td><td>${mine.toLocaleString('fa-IR')} ${esc(challenge.unit)}</td><td>${Math.max(0,Number(challenge.target_value)-mine).toLocaleString('fa-IR')}</td></tr><tr><td>حریف</td><td>${other.toLocaleString('fa-IR')} ${esc(challenge.unit)}</td><td>${Math.max(0,Number(challenge.target_value)-other).toLocaleString('fa-IR')}</td></tr></tbody></table></div><p class="muted">هر فعالیتی ثبت شود، مجموع هر دو نفر در جدول به‌روز می‌شود.</p></section>`}
 function challengeForm(){return `<section class="card"><span class="pill">مرحله بعدی</span><h2>چالش مشترکتان را تعریف کنید</h2><p class="muted">یک فعالیت و یک هدف ماهانه انتخاب کن؛ این هدف برای هر دوی شما یکسان است.</p><label class="field">نوع فعالیت</label><input id="title" placeholder="مثلاً شنا یا درازنشست"><p class="muted">چه کاری را هر دو نفر انجام می‌دهید؟</p><label class="field">هدف هر نفر تا پایان ماه</label><input id="target" type="number" min="1" placeholder="مثلاً ۱۰٬۰۰۰" inputmode="numeric"><label class="field">واحد شمارش</label><input id="unit" placeholder="مثلاً بار، دقیقه یا صفحه"><div class="info-panel"><b>بعد از ساخت چالش چه می‌شود؟</b><p>هر دو نفر فعالیت روزانه را ثبت می‌کنید و مجموع شناهای شما در جدول کنار هم نمایش داده می‌شود. هدف هر دو نفر یکسان است.</p></div><button id="newchallenge">ساخت چالش مشترک</button><p class="muted">فقط سازنده اتاق می‌تواند چالش را بسازد.</p></section>`}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(b){tab=b.dataset.tab;render()}});
 
